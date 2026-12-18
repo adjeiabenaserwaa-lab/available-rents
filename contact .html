@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sefwi Wiawso Homes | Book a Viewing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Sefwi Wiawso Homes</a>
+      <button id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Listings</a></li>
+          <li><a href="contact.html" class="active">Book a Viewing</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h1>Book a Property Viewing</h1>
+      <p>Fill out the form below and an agent will confirm your inspection time.</p>
+
+      <form id="viewing-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 0506111778" required>
+        </div>
+
+        <div class="form-group">
+          <label for="property">Property of Interest</label>
+          <select id="property" name="property">
+            <option value="2-bed">2-Bedroom Self-Contained (GHS 750/mo)</option>
+            <option value="3-bed">3-Bedroom Detached House (GHS 1,450/mo)</option>
+            <option value="single">Single Room Self-Contained (GHS 450/mo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Viewing Date & Notes</label>
+          <textarea id="date" name="date" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Request Viewing</button>
+        <p id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sefwi Wiawso Homes & Rentals. Call/WhatsApp: +233 506111778</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
